@@ -1,11 +1,14 @@
 {
-  "name": "@ipvr9/mcp-limitless-server",
+  "name": "@iflow-mcp/ipvr9_mcp-limitless-server",
   "version": "0.1.0",
   "description": "MCP Server for interacting with the Limitless API",
   "license": "MIT",
   "author": "Ryan Boyle (https://github.com/ipvr9/mcp-limitless-server)",
   "type": "module",
   "main": "dist/server.js",
+  "bin": {
+    "iflow-mcp-ipvr9-mcp-limitless-server": "dist/server.js"
+  },
   "scripts": {
     "build": "tsc",
     "start": "node dist/server.js",

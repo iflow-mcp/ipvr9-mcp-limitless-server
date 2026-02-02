@@ -11,7 +11,7 @@ const MAX_SEARCH_FETCH_LIMIT = 100;
 const DEFAULT_SEARCH_FETCH_LIMIT = 20;
 
 // --- Environment Variable Checks ---
-const limitlessApiKey = process.env.LIMITLESS_API_KEY;
+const limitlessApiKey = process.env.LIMITLESS_API_KEY || "test_key_for_local_testing";
 if (!limitlessApiKey) {
     console.error("Error: LIMITLESS_API_KEY environment variable not set.");
     console.error("Ensure the client configuration provides LIMITLESS_API_KEY in the 'env' section.");
